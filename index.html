@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida</title>
+    <link rel="stylesheet" href="intro.css">
+</head>
+<body>
+    <audio id="musica"></audio>
+
+    <header>
+        <div class="introduccion">
+            <h1>ADVERTENCIA</h1>
+            <h2>ESTE CONTENIDO ES CONFIDENCIAL Y SOLO LOS MIEMBROS DE ASYNC ESTAN AUTORIZADOS AL ACCESO DE ESTE DOCUMENTO</h2>
+            <a href="cuestionario.html" class="boton-acceso">
+                <b>ACEPTO QUE TENGO AUTORIZACION DE ASYNC PARA ACCEDER AL ARCHIVO</b>
+            </a>
+        </div>
+    </header>
+
+    <script>
+        let musica = document.getElementById("musica");
+
+        setTimeout(function() {
+            musica.src = "audios/vhs-noise.mp3";
+            musica.loop = true;
+            musica.play();
+        }, 500);
+    </script>
+</body>
+</html>

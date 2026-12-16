@@ -1,0 +1,36 @@
+body {
+    background-image: url('luxa.org-opacity-changed-vhs-broken.gif'), url('intro.png');
+    background-repeat: repeat, no-repeat;
+    background-color: #2137f5;
+    background-size: cover, 700px auto;
+    background-position: center, center 60px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.introduccion {
+    padding: 10px 25px;
+    font-size: 16px;
+    text-align: center;
+}
+
+h1, h2 {
+    font-size: 50px;
+    -webkit-text-stroke: 1px white;
+}
+
+.boton-acceso {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    border: 2px solid black;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.boton-acceso:hover {
+    background-color: rgb(167, 167, 94);
+}
